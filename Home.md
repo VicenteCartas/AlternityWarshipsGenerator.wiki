@@ -4,7 +4,7 @@ Welcome to the **Alternity Warship Generator** wiki — a desktop app for buildi
 
 ## Guides
 
-- **[Modding Guide](Modding-Guide)** — Create and share mods that add new equipment, tweak stats, or overhaul entire data sections
+- **[[Modding Guide]]** — Create and share mods that add new equipment, tweak stats, or overhaul entire data sections
 
 ## Quick Links
 
